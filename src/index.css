@@ -10,6 +10,8 @@
   /* Dark orange for hover/active states */
   --color-smoke: #2D2A26;
   /* Dark text for contrast */
+  --color-charcoal: #2D2A26;
+  /* Alias for smoke, used in components */
   --color-accent-yellow: #FFD23F;
   /* Playful yellow accent */
   --color-accent-green: #7CB342;
@@ -56,6 +58,10 @@
   --shadow-hard: 4px 4px 0px var(--color-text);
   --shadow-hard-sm: 2px 2px 0px var(--color-text);
   --shadow-hover: 6px 6px 0px var(--color-text);
+  
+  /* Soft Shadows for cards */
+  --shadow-soft: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --shadow-elevated: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
 
   --border-thick: 2px solid var(--color-text);
 }

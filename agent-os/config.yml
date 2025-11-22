@@ -1,5 +1,5 @@
 version: 2.1.1
-last_compiled: 2025-11-22 00:30:17
+last_compiled: 2025-11-22 21:54:10
 
 # ================================================
 # Compiled with the following settings:
@@ -9,5 +9,5 @@ last_compiled: 2025-11-22 00:30:17
 profile: default
 claude_code_commands: true
 use_claude_code_subagents: true
-agent_os_commands: false
+agent_os_commands: true
 standards_as_claude_code_skills: false
